@@ -24,8 +24,8 @@ A clean, self-contained PyTorch implementation of a **GPT-2–style causal langu
 ## How to Run
 1. Clone the repository:
    ```bash
-  git clone https://github.com/saqi01/llm-projects.git
-cd llm-projects/01-gpt2-tinystories-from-scratch
+   git clone https://github.com/saqi01/llm-projects.git
+   cd llm-projects/01-gpt2-tinystories-from-scratch
    ```
 2. Install dependencies:
    ```bash
