@@ -1,7 +1,7 @@
 # GPT-2 from Scratch on TinyStories
 
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/saqi01/gpt2-tinystories-from-scratch/blob/main/gpt2_tinystories.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/saqi01/llm-projects/blob/main/01-gpt2-tinystories-from-scratch/gpt2_tinystories.ipynb)
 
 A clean, self-contained PyTorch implementation of a **GPT-2–style causal language model** built from scratch and trained on a ~10,000-story subset of the [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) dataset.
 
@@ -24,8 +24,8 @@ A clean, self-contained PyTorch implementation of a **GPT-2–style causal langu
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/saqi01/gpt2-tinystories-from-scratch.git
-   cd gpt2-tinystories-from-scratch
+  git clone https://github.com/saqi01/llm-projects.git
+cd llm-projects/01-gpt2-tinystories-from-scratch
    ```
 2. Install dependencies:
    ```bash
